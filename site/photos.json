@@ -1,0 +1,7 @@
+---
+layout: null
+---
+[
+{% for f in site.static_files %}{% assign prefix = f.path | slice: 0, 8 %}{% if prefix == '/photos/' %}{{ f.path | jsonify }},{% endif %}{% endfor %}
+null
+]
